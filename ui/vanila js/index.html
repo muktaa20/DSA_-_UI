@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multi-Counter Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Dashboard Header -->
+  <header class="dashboard-header">
+    <h1 class="dashboard-title">Multi-Counter Dashboard</h1>
+    <!-- <div class="header-meta">
+      <span>20 December 2026</span>
+      <div class="avatar-circle">👤</div>
+    </div> -->
+  </header>
+
+  <!-- <button class="btn-add-counter">+ Add New Counter</button> -->
+
+  <!-- Dashboard Grid -->
+  <main class="dashboard-grid">
+
+    <!-- 1. Step Counter -->
+    <div class="counter-card card-green">
+      <div class="card-header">
+        <div>
+          <h3 class="card-title">Step Counter</h3>
+          <p class="card-subtitle">(e.g., walking)</p>
+        </div>
+        <span class="card-icon">🚶</span>
+      </div>
+
+      <div class="counter-value">1,428</div>
+
+      <div class="btn-group">
+        <button class="btn btn-minus">−</button>
+        <button class="btn btn-reset">Reset</button>
+        <button class="btn btn-plus">+</button>
+      </div>
+
+      <p class="card-footer">Today's Goal: 5000</p>
+    </div>
+
+    <!-- 2. Cart Items (Bounded Counter) -->
+    <div class="counter-card card-blue">
+      <div class="card-header">
+        <div>
+          <h3 class="card-title">Cart Items</h3>
+          <p class="card-subtitle">(Shopping)</p>
+        </div>
+        <span class="card-icon">🛒</span>
+      </div>
+
+      <div class="counter-value">04</div>
+
+      <div class="btn-group">
+        <button class="btn btn-minus">−</button>
+        <button class="btn btn-blue">+</button>
+      </div>
+
+      <p class="card-footer">Max: 20 Items</p>
+    </div>
+
+    <!-- 3. Project Notes (Character / Word Counter) -->
+    <div class="counter-card card-purple">
+      <div class="card-header">
+        <div>
+          <h3 class="card-title">Project Notes</h3>
+          <p class="card-subtitle">Textarea</p>
+        </div>
+        <span class="card-icon">📝</span>
+      </div>
+
+      <textarea class="notes-textarea" placeholder="Type your project notes here...">Designing the new dashboard UI...</textarea>
+
+      <div class="notes-stats">
+        <span>Chars: 35 / 500</span>
+        <span>Words: 4</span>
+      </div>
+
+      <button class="btn btn-purple">Clear Text</button>
+    </div>
+
+    <!-- 4. Goal Progress -->
+    <div class="counter-card card-teal">
+      <div class="card-header">
+        <div>
+          <h3 class="card-title">Goal Progress</h3>
+          <p class="card-subtitle">(Savings)</p>
+        </div>
+        <span class="card-icon">💰</span>
+      </div>
+
+      <div class="circular-progress">
+        <div class="circular-inner">65%</div>
+      </div>
+
+      <p class="card-footer">$6,500 / $10,000<br />Goal: Save for Vacation</p>
+
+      <div class="btn-group">
+        <button class="btn btn-plus">+$100</button>
+        <button class="btn btn-plus">+$500</button>
+        <button class="btn btn-reset">Reset Goal</button>
+      </div>
+    </div>
+
+    <!-- 5. Task Checklist -->
+    <div class="counter-card card-orange">
+      <div class="card-header">
+        <div>
+          <h3 class="card-title">Task Checklist</h3>
+          <p class="card-subtitle">(Daily Standup)</p>
+        </div>
+        <span class="card-icon">📋</span>
+      </div>
+
+      <div class="card-footer" style="font-size: 1rem;">7 / 12 Completed</div>
+
+      <div class="progress-track">
+        <div class="progress-fill" style="width: 58%;"></div>
+      </div>
+
+      <ul class="checklist">
+        <li><span>1. Review PRs (Done)</span> <input type="checkbox" checked /></li>
+        <li><span>2. Update Jira (Done)</span> <input type="checkbox" checked /></li>
+        <li><span>3. Sync with Team (Pending)</span> <input type="checkbox" /></li>
+      </ul>
+
+      <div class="btn-group">
+        <button class="btn btn-plus">Mark as Done</button>
+        <button class="btn btn-reset">Reset List</button>
+      </div>
+    </div>
+
+    <!-- 6. Focus Timer -->
+    <div class="counter-card card-red">
+      <div class="card-header">
+        <div>
+          <h3 class="card-title">Focus Timer</h3>
+          <p class="card-subtitle">Pomodoro Session</p>
+        </div>
+        <span class="card-icon">🍅</span>
+      </div>
+
+      <div class="counter-value">14:53</div>
+
+      <div class="btn-group">
+        <button class="btn btn-plus">Start</button>
+        <button class="btn btn-pause">Pause</button>
+        <button class="btn btn-reset">Reset</button>
+      </div>
+
+      <p class="card-footer">(MM:SS)</p>
+    </div>
+
+  </main>
+<script src="script.js"></script>
+</body>
+</html>
